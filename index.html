@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishaq Balogun | ML/AI Engineer & Python Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="tail-container bg-slate-950 text-slate-200">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 bg-blue-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">IB</div>
+                <span class="text-2xl font-semibold heading-font tracking-tight">Ishaq Balogun</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <!-- <a href="#home" onclick="smoothScrollTo('home')" class="nav-link">Home</a> -->
+                <a href="#about" onclick="smoothScrollTo('about')" class="nav-link">About</a>
+                <a href="#skills" onclick="smoothScrollTo('skills')" class="nav-link">Skills</a>
+                <a href="#projects" onclick="smoothScrollTo('projects')" class="nav-link">Projects</a>
+                <!-- <a href="#services" onclick="smoothScrollTo('services')" class="nav-link">Services</a> -->
+                <!-- <a href="#experience" onclick="smoothScrollTo('experience')" class="nav-link">Experience</a> -->
+                <!-- <a href="#certifications" onclick="smoothScrollTo('certifications')" class="nav-link">Certifications</a> -->
+                <!-- <a href="#contact" onclick="smoothScrollTo('contact')" class="nav-link">Contact</a>x -->
+            </div>
+
+            <button onclick="toggleMobileMenu()" 
+                    class="md:hidden w-10 h-10 flex items-center justify-center text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-800 py-4">
+            <div class="flex flex-col px-6 gap-4 text-lg">
+                <!-- <a href="#home" onclick="toggleMobileMenu()" class="nav-link">Home</a> -->
+                <a href="#about" onclick="toggleMobileMenu()" class="nav-link">About</a>
+                <a href="#skills" onclick="toggleMobileMenu()" class="nav-link">Skills</a>
+                <a href="#projects" onclick="toggleMobileMenu()" class="nav-link">Projects</a>
+                <!-- <a href="#services" onclick="toggleMobileMenu()" class="nav-link">Services</a> -->
+                <!-- <a href="#experience" onclick="toggleMobileMenu()" class="nav-link">Experience</a> -->
+                <!-- <a href="#certifications" onclick="toggleMobileMenu()" class="nav-link">Certifications</a> -->
+                <!-- <a href="#contact" onclick="toggleMobileMenu()" class="nav-link">Contact</a> -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home / Hero -->
+    <section id="home" class="hero-bg min-h-screen flex items-center pt-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8 pt-12 md:pt-0">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-slate-800 rounded-full text-sm">
+                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                    Available for freelance opportunities
+                </div>
+
+                <div class="inline-flex items-center gap-3 px-8 py-4 bg-blue-600 hover:bg-blue-700 transition rounded-2xl font-semibold text-lg mt-6">
+                    <h3>Portal still undergoing development</h3>
+                </div>
+                
+                <h1 class="text-6xl md:text-6xl font-bold heading-font leading-tight tracking-tighter">
+                    Hi, I'm <span class="text-blue-400">Ishaq Balogun</span>
+                </h1>
+
+                <p class="text-3xl text-slate-400"><span id="typing"></span></p>
+                
+                <!-- <p span class="text-3xl text-slate-400">Machine Learning Engineer &amp; Python Developer</p> -->
+                
+                <!-- Building intelligent systems that solve real-world problems. 
+                    Passionate about deep learning, computer vision, and scalable ML infrastructure. -->
+                <p class="max-w-md text-lg text-slate-400">
+                    Highly motivated and detailed-oriented Computer Science graduate with an 
+                    intermediate expertise in Python, Data Science, Machine Learning, Deep Learning 
+                    using ready-made Python frameworks and libraries. 
+                    Skilled in solving real-world problems through algorithms, 
+                    clean code, and modern tech tools. I'm eager to contribute to innovative teams and grow as a full-stack 
+                    Machine Learning, Deep Learning and Generative AI engineer.
+                </p>
+                
+                <div class="flex items-center gap-4">
+                    <a href="https://www.github.com/balogun99" 
+                       onclick="smoothScrollTo('projects')"
+                       class="px-8 py-4 bg-blue-600 hover:bg-blue-700 transition-colors rounded-2xl font-semibold flex items-center gap-3">
+                        View Projects
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#" 
+                       onclick="smoothScrollTo('projects')"
+                       class="px-4 py-4 bg-blue-600 hover:bg-blue-700 transition-colors rounded-2xl font-semibold flex items-center gap-3">
+                        Download 
+                        Resume
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="flex gap-8 pt-6">
+                    <a href="https://www.github.com/balogun99" class="flex items-center gap-2 hover:text-blue-400 transition-colors">
+                        <i class="fa-brands fa-github text-2xl"></i>
+                        <span class="text-sm">GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/ishaq-balogun-2a13282b2" class="flex items-center gap-2 hover:text-blue-400 transition-colors">
+                        <i class="fa-brands fa-linkedin text-2xl"></i>
+                        <span class="text-sm">LinkedIn</span>
+                    </a>
+                    <a href="#" class="flex items-center gap-2 hover:text-blue-400 transition-colors">
+                        <i class="fa-brands fa-twitter text-2xl"></i>
+                        <span class="text-sm">Twitter</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="flex justify-center">
+                <div class="relative">
+                    <div class="w-80 h-80 md:w-96 md:h-96 bg-gradient-to-br from-blue-500 via-purple-500 to-violet-500 rounded-[4rem] p-2 shadow-2xl">
+                        <img src="img/PXL_20250613_104952886.PORTRAIT.jpg" //https://picsum.photos/id/64/800/800 
+                             alt="Ishaq"
+                             class="w-full h-full object-cover rounded-[3rem]">
+                    </div>
+                    <!-- Floating badges -->
+                    <div class="absolute -top-6 -right-6 bg-slate-900 border border-slate-700 rounded-3xl px-5 py-3 shadow-xl">
+                        <div class="flex items-center gap-3">
+                            <div class="text-emerald-400">
+                                <i class="fa-solid fa-trophy text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold">Kaggle Expert</p>
+                                <p class="text-xs text-slate-400">Top 3%</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -bottom-6 -left-6 bg-slate-900 border border-slate-700 rounded-3xl px-6 py-4 shadow-xl flex items-center gap-4">
+                        <div class="text-4xl font-bold text-blue-400">15+</div>
+                        <div class="text-sm leading-tight">
+                            Projects<br>
+                            <span class="text-slate-400">Delivered</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fa-solid fa-chevron-down text-3xl text-slate-400"></i>
+        </div>
+    </section>
+
+    <!-- about me more edited -->
+     <!-- Professional About Me Section -->
+    <section id="about" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16 items-center">
+                
+                <!-- Left Image Column -->
+                <div class="md:col-span-5">
+                    <div class="relative">
+                        <img src="img/PXL_20250613_104952886.PORTRAIT.jpg" 
+                            alt="Ishaq"
+                            class="rounded-3xl shadow-2xl w-full object-cover">
+                        <div class="absolute -bottom-6 -right-6 bg-slate-800 border border-slate-700 rounded-3xl p-6 shadow-xl max-w-[220px]">
+                            <div class="flex items-center gap-4">
+                                <div class="text-4xl">🚀</div>
+                                <div>
+                                    <p class="font-semibold text-lg">3+ Years Experience</p>
+                                    <p class="text-sm text-slate-400">Building production ML/AI systems</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Content Column -->
+                <div class="md:col-span-7 space-y-8">
+                    <div>
+                        <span class="uppercase tracking-widest text-blue-400 font-2xl text-md">About Me</span>
+                        <h2 class="text-5xl font-bold heading-font tracking-tighter mt-3 leading-tight">
+                            Passionate Machine Learning Engineer &amp; AI Problem Solver
+                        </h2>
+                    </div>
+                    
+                    <div class="prose prose-invert prose-lg text-slate-300 max-w-none space-y-6">
+                        <p>
+                            I am a dedicated <strong>Machine Learning, Deep Learning Engineer, Data Scientist</strong> and <strong>Python Developer</strong> with over three years of experience turning complex data into intelligent, scalable solutions. 
+                            My expertise lies in designing, developing, and deploying end-to-end ML/AI systems that deliver measurable business and lifetime impact.
+                        </p>
+                        
+                        <p>
+                            I specialize in <strong>Machine Learning</strong>, <strong>Deep Learning</strong>, <strong>Generative AI</strong>, <strong>Computer Vision</strong>, <strong>Natural Language Processing</strong>, and building production-ready machine learning pipelines. 
+                            Proficient in <strong>Python</strong>, I leverage frameworks such as PyTorch, TensorFlow, Scikit-learn, and Streamlit to create powerful predictive models and intuitive data applications.
+                        </p>
+                        
+                        <p>
+                            From developing advanced neural networks and transformer-based models to architecting MLOps workflows and interactive dashboards with Streamlit, I thrive on solving challenging problems at the intersection of data science and software engineering.
+                        </p>
+                    </div>
+                    
+                    <!-- Highlights -->
+                    <div class="grid grid-cols-2 gap-x-12 gap-y-8 pt-6">
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-3">
+                                <span class="text-emerald-400 text-xl">✓</span>
+                                <span class="font-medium">Machine Learning, Deep Learning &amp; Neural Networks</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-emerald-400 text-xl">✓</span>
+                                <span class="font-medium">Computer Vision &amp; NLP</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-emerald-400 text-xl">✓</span>
+                                <span class="font-medium">MLOps &amp; Model Deployment</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-3">
+                                <span class="text-emerald-400 text-xl">✓</span>
+                                <span class="font-medium">Streamlit Web Applications</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-emerald-400 text-xl">✓</span>
+                                <span class="font-medium">Data Science &amp; Analytics</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-emerald-400 text-xl">✓</span>
+                                <span class="font-medium">Cloud &amp; Scalable AI Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-8 border-t border-slate-700">
+                        <p class="text-slate-400 italic">
+                            "I believe the true power of AI lies not just in sophisticated algorithms, but in creating solutions that are reliable, interpretable, and genuinely valuable to users."
+                        </p>
+                        <p class="mt-6 font-medium">— Ishaq Balogun</p>
+                    </div>
+                    
+                    <a href="https://www.linkedin.com/ishaq-balogun-2a13282b2" 
+                    onclick="smoothScrollTo('contact')"
+                    class="inline-flex items-center gap-3 px-8 py-4 bg-blue-600 hover:bg-blue-700 transition rounded-2xl font-semibold text-lg mt-6">
+                        Let's Connect
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills animation on scroll -->
+
+    <!-- Beautiful Skills Section with Scroll Animations -->
+    <section id="skills" class="py-24 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <!-- <span class="uppercase tracking-[3px] text-blue-400 font-medium text-sm">CHAPTER 02</span> -->
+                <h2 class="text-5xl md:text-6xl font-bold heading-font tracking-tighter mt-3">
+                    Technical Expertise
+                </h2>
+                <p class="mt-4 text-slate-400 text-lg max-w-md mx-auto">
+                    Tools and technologies I use to build intelligent systems
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-x-16 gap-y-14" id="skills-grid">
+                
+                <!-- Python -->
+                <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-yellow-500/10 text-yellow-400 rounded-2xl flex items-center justify-center text-2xl">
+                                <i class="fa-brands fa-python"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">Python</h3>
+                                <p class="text-sm text-slate-400">Core language &amp; ecosystem</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">95%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="95"></div>
+                    </div>
+                </div>
+
+                <!-- Machine Learning -->
+                <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-purple-500/10 text-purple-400 rounded-2xl flex items-center justify-center text-2xl">
+                                🧠
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">Machine Learning</h3>
+                                <p class="text-sm text-slate-400">Scikit-learn, XGBoost, etc.</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">92%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="92"></div>
+                    </div>
+                </div>
+
+                <!-- Deep Learning -->
+                <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-indigo-500/10 text-indigo-400 rounded-2xl flex items-center justify-center text-2xl">
+                                🔥
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">Deep Learning</h3>
+                                <p class="text-sm text-slate-400">PyTorch • TensorFlow  • Keras  • Transformers</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">88%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="88"></div>
+                    </div>
+                </div>
+
+                <!-- Data Science -->
+                <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-cyan-500/10 text-cyan-400 rounded-2xl flex items-center justify-center text-2xl">
+                                📊
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">Data Science</h3>
+                                <p class="text-sm text-slate-400">Pandas • NumPy • Visualization</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">93%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="93"></div>
+                    </div>
+                </div>
+
+                <!-- Streamlit -->
+                <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-emerald-500/10 text-emerald-400 rounded-2xl flex items-center justify-center text-2xl">
+                                📱
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">Streamlit</h3>
+                                <p class="text-sm text-slate-400">Interactive ML Web Apps &amp; dashboards</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">87%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="87"></div>
+                    </div>
+                </div>
+
+                <!-- SQL -->
+                <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-orange-500/10 text-orange-400 rounded-2xl flex items-center justify-center text-2xl">
+                                🗄️
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">SQL</h3>
+                                <p class="text-sm text-slate-400">Database design &amp; querying</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">90%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="90"></div>
+                    </div>
+                </div>
+
+                <!-- Git & GitHub -->
+                <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-slate-500/10 text-slate-300 rounded-2xl flex items-center justify-center text-2xl">
+                                <i class="fa-brands fa-git-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">Git &amp; GitHub</h3>
+                                <p class="text-sm text-slate-400">Version control &amp; collaboration</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">95%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="95"></div>
+                    </div>
+                </div>
+
+                <!-- HTML/CSS -->
+                <!-- <div class="group skill-item">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-sky-500/10 text-sky-400 rounded-2xl flex items-center justify-center text-2xl">
+                                <i class="fa-brands fa-html5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-xl">HTML / CSS</h3>
+                                <p class="text-sm text-slate-400">Frontend &amp; UI development</p>
+                            </div>
+                        </div>
+                        <span class="text-3xl font-bold text-emerald-400 percent">82%</span>
+                    </div>
+                    <div class="h-3 bg-slate-800 rounded-3xl overflow-hidden">
+                        <div class="skill-bar h-full w-0 rounded-3xl transition-all duration-1500 ease-out" data-width="82"></div>
+                    </div>
+                </div> -->
+
+            </div>
+
+            <div class="text-center mt-20 text-slate-400 text-sm">
+                Always learning • Currently exploring <span class="text-violet-400 font-medium">LLMs &amp; Agentic AI</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ends -->
+
+    <!-- Projects -->
+
+    <!-- ====================== PROJECTS SLIDER SECTION ====================== -->
+<section id="projects" class="py-24 bg-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+            <div>
+                <!-- <span class="uppercase tracking-[3px] text-blue-400 font-medium text-sm">CHAPTER 03</span> -->
+                <h2 class="text-5xl md:text-6xl font-bold heading-font tracking-tighter mt-3">
+                    Featured Projects
+                </h2>
+            </div>
+            <a href="https://github.com/balogun99" target="_blank" 
+               class="mt-6 md:mt-0 inline-flex items-center gap-3 text-blue-400 hover:text-blue-300 font-medium group">
+                View all on GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square group-hover:rotate-45 transition"></i>
+            </a>
+        </div>
+
+        <!-- Slider -->
+        <div class="relative group">
+            <div id="projects-slider" 
+                 class="flex gap-8 overflow-x-auto snap-x snap-mandatory scrollbar-hide scroll-smooth pb-8 -mx-2 px-2">
+                <!-- Populated by JavaScript -->
+            </div>
+
+            <!-- Arrows -->
+            <button onclick="prevSlide()" 
+                    class="absolute -left-6 top-1/2 -translate-y-1/2 w-14 h-14 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-2xl flex items-center justify-center text-2xl shadow-xl transition z-10 opacity-0 group-hover:opacity-100">
+                ←
+            </button>
+            <button onclick="nextSlide()" 
+                    class="absolute -right-6 top-1/2 -translate-y-1/2 w-14 h-14 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-2xl flex items-center justify-center text-2xl shadow-xl transition z-10 opacity-0 group-hover:opacity-100">
+                →
+            </button>
+
+            <!-- Auto-play Button -->
+            <button onclick="toggleAutoPlay()" 
+                    id="autoplay-btn"
+                    class="absolute bottom-6 right-6 w-10 h-10 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-2xl flex items-center justify-center text-lg z-20 transition">
+                ⏸️
+            </button>
+        </div>
+
+        <!-- Dots -->
+        <div id="slider-dots" class="flex justify-center gap-3 mt-8"></div>
+    </div>
+</section>
+
+<!-- ====================== PROJECT MODAL ====================== -->
+<div id="project-modal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-xl z-[100] flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-hidden flex flex-col">
+        
+        <!-- Modal Image -->
+        <div class="relative">
+            <img id="modal-image" src="" alt="" class="w-full h-64 object-cover">
+            <button onclick="closeModal()" 
+                    class="absolute top-4 right-4 w-10 h-10 bg-black/70 hover:bg-black/90 rounded-full flex items-center justify-center text-xl text-white transition">
+                ✕
+            </button>
+        </div>
+        
+        <div class="p-8 overflow-y-auto flex-1">
+            <h2 id="modal-title" class="text-3xl font-bold mb-2"></h2>
+            <div id="modal-badge" class="inline-block px-4 py-1 text-xs font-semibold rounded-2xl mb-6"></div>
+            
+            <div id="modal-description" class="text-slate-300 leading-relaxed text-[17px] mb-8"></div>
+            
+            <!-- Technologies -->
+            <div class="mb-8">
+                <h4 class="font-semibold text-slate-400 mb-4">Technologies Used</h4>
+                <div id="modal-tech" class="flex flex-wrap gap-2"></div>
+            </div>
+            
+            <!-- Achievements -->
+            <div class="mb-8">
+                <h4 class="font-semibold text-slate-400 mb-4">Key Achievements</h4>
+                <ul id="modal-achievements" class="space-y-3 text-slate-300"></ul>
+            </div>
+            
+            <!-- Buttons -->
+            <div class="flex gap-4 pt-6 border-t border-slate-700">
+                <a id="modal-github" href="#" target="_blank"
+                   class="flex-1 py-5 text-center border border-slate-600 hover:border-white rounded-2xl transition font-medium flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a id="modal-demo" href="#" target="_blank"
+                   class="flex-1 py-5 text-center bg-blue-600 hover:bg-blue-700 rounded-2xl transition font-medium flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-external-link-alt"></i> Live Demo
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- ends here -->
+
+
+
+    <!-- Services -->
+    <section id="services" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <!-- <span class="text-blue-400 font-medium">CHAPTER 04</span> -->
+                <h2 class="text-5xl heading-font font-semibold mt-3">Services I Offer</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass border border-slate-700 p-10 rounded-3xl hover:border-blue-500 group transition-all">
+                    <div class="w-14 h-14 bg-blue-500/10 text-blue-400 rounded-2xl flex items-center justify-center mb-8 text-3xl group-hover:scale-110 transition">🧠</div>
+                    <h3 class="text-2xl font-semibold mb-4">Custom ML Solutions</h3>
+                    <p class="text-slate-400">End-to-end machine learning model development, training, and deployment tailored to your desired needs.</p>
+                    <ul class="mt-8 space-y-3 text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i>Machine Learning</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i>Deep Learning</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> NLP &amp; LLMs</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Predictive Systems</li>
+                    </ul>
+                </div>
+                
+                <div class="glass border border-slate-700 p-10 rounded-3xl hover:border-blue-500 group transition-all">
+                    <div class="w-14 h-14 bg-purple-500/10 text-purple-400 rounded-2xl flex items-center justify-center mb-8 text-3xl group-hover:scale-110 transition">📊</div>
+                    <h3 class="text-2xl font-semibold mb-4">Data Science Consulting</h3>
+                    <p class="text-slate-400">Data pipeline architecture, exploratory analysis, feature engineering, and actionable insights.</p>
+                    <ul class="mt-8 space-y-3 text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> ETL Pipelines</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Dashboarding</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> A/B Testing</li>
+                    </ul>
+                </div>
+                
+                <div class="glass border border-slate-700 p-10 rounded-3xl hover:border-blue-500 group transition-all">
+                    <div class="w-14 h-14 bg-emerald-500/10 text-emerald-400 rounded-2xl flex items-center justify-center mb-8 text-3xl group-hover:scale-110 transition">🚀</div>
+                    <h3 class="text-2xl font-semibold mb-4">MLOps &amp; Infrastructure</h3>
+                    <p class="text-slate-400">Production ML deployment, model monitoring, CI/CD for ML, and scalable cloud infrastructure.</p>
+                    <ul class="mt-8 space-y-3 text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Github Actions</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> MLflow &amp; DVC</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> Model Serving</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> AWS</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- works experence new -->
+
+    <!-- Work Experience Timeline -->
+    <section id="experience" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <!-- <span class="uppercase tracking-[3px] text-blue-400 font-medium text-sm">CHAPTER 05</span> -->
+                <h2 class="text-5xl md:text-6xl font-bold heading-font tracking-tighter mt-3">
+                    Work Experience
+                </h2>
+                <p class="mt-4 text-slate-400 text-lg">My journey building intelligent systems</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <!-- Timeline -->
+                <div class="relative border-l-2 border-slate-700 pl-8 md:pl-12">
+                    
+                    <!-- Experience 1 -->
+                    <div class="mb-16 relative">
+                        <div class="absolute -left-[9px] w-4 h-4 bg-blue-600 rounded-full border-4 border-slate-900"></div>
+                        <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
+                            <div class="md:w-48 shrink-0">
+                                <span class="font-mono text-sm text-slate-400">2023 — Present</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col md:flex-row md:items-center justify-between">
+                                    <div>
+                                        <h3 class="text-2xl font-semibold">Senior Machine Learning Engineer</h3>
+                                        <!-- <p class="text-blue-400 text-lg">Nexus AI • San Francisco, CA</p> -->
+                                    </div>
+                                    <span class="text-xs font-medium bg-emerald-900/50 text-emerald-400 px-4 py-2 rounded-2xl mt-2 md:mt-0">Self-paced</span>
+                                </div>
+                                <ul class="mt-6 space-y-4 text-slate-300">
+                                    <li class="flex gap-3">
+                                        <span class="text-emerald-400 mt-1.5">•</span>
+                                        Built a Support Vector Machine Classifier (SVC) model with the Accuracy of 100% on the training data, 
+                                        whie the testing data obtained Accuracy score of 99.85%.
+                                    </li>
+                                    <!-- <li class="flex gap-3">
+                                        <span class="text-emerald-400 mt-1.5">•</span>
+                                        Architected scalable MLOps pipelines using MLflow, Docker, and Kubernetes serving 500k+ daily inferences
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-emerald-400 mt-1.5">•</span>
+                                        Mentored 5 junior engineers and established best practices for model deployment
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-emerald-400 mt-1.5">•</span>
+                                        Implemented LLM-powered features resulting in 42% improvement in user engagement
+                                    </li> -->
+                                </ul>
+                                <div class="mt-6 flex flex-wrap gap-2">
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">Scikit-learn</span>
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">Github</span>
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">FastAPI</span>
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">Streamlit</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="mb-16 relative">
+                        <div class="absolute -left-[9px] w-4 h-4 bg-blue-600 rounded-full border-4 border-slate-900"></div>
+                        <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-8">
+                            <div class="md:w-48 shrink-0">
+                                <span class="font-mono text-sm text-slate-400">2022 — Present</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col md:flex-row md:items-center justify-between">
+                                    <div>
+                                        <h3 class="text-2xl font-semibold">Data Scientist &amp; Python Developer</h3>
+                                        <!-- <p class="text-blue-400 text-lg">StartSphere Inc. • New York, NY</p> -->
+                                    </div>
+                                    <span class="text-xs font-medium bg-emerald-900/50 text-emerald-400 px-4 py-2 rounded-2xl mt-2 md:mt-0">Self-paced</span>
+                                </div>
+                                <!-- <ul class="mt-6 space-y-4 text-slate-300">
+                                    <li class="flex gap-3">
+                                        <span class="text-emerald-400 mt-1.5">•</span>
+                                        Designed and implemented end-to-end data pipelines processing 2TB+ of daily data
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-emerald-400 mt-1.5">•</span>
+                                        Built predictive analytics models for customer churn and lifetime value
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="text-emerald-400 mt-1.5">•</span>
+                                        Developed internal tools and dashboards that improved team productivity by 45%
+                                    </li>
+                                </ul> -->
+                                <div class="mt-6 flex flex-wrap gap-2">
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">Python</span>
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">Scikit-learn</span>
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">Pandas</span>
+                                    <span class="text-xs px-3 py-1 bg-slate-800 rounded-full">FastAPI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                <a href="https://www.linkedin.com/ishaq-balogun-2a13282b2" onclick="smoothScrollTo('contact')" 
+                class="inline-flex items-center gap-3 px-8 py-4 bg-white text-slate-950 font-semibold rounded-2xl hover:bg-slate-200 transition">
+                    Interested in working together?
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ends here -->
+
+    <!-- Certifications -->
+    <section id="certifications" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <!-- <span class="text-blue-400 font-medium">CHAPTER 06</span> -->
+                <h2 class="text-5xl heading-font font-semibold mt-3">Certifications</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass border border-slate-700 rounded-3xl p-8">
+                    <div class="flex justify-between">
+                        <div>
+                            <div class="font-semibold">Deep Learning Specialization</div>
+                            <div class="text-sm text-slate-400">Coursera • Andrew Ng</div>
+                        </div>
+                        <span class="text-xs bg-emerald-900 text-emerald-300 px-4 py-2 rounded-2xl h-fit">2024</span>
+                    </div>
+                </div>
+                <div class="glass border border-slate-700 rounded-3xl p-8">
+                    <div class="flex justify-between">
+                        <div>
+                            <div class="font-semibold">AWS Certified Machine Learning</div>
+                            <div class="text-sm text-slate-400">Amazon Web Services</div>
+                        </div>
+                        <span class="text-xs bg-emerald-900 text-emerald-300 px-4 py-2 rounded-2xl h-fit">2023</span>
+                    </div>
+                </div>
+                
+                <div class="glass border border-slate-700 rounded-3xl p-8">
+                    <div class="flex justify-between">
+                        <div>
+                            <div class="font-semibold">TensorFlow Developer Certificate</div>
+                            <div class="text-sm text-slate-400">Google</div>
+                        </div>
+                        <span class="text-xs bg-emerald-900 text-emerald-300 px-4 py-2 rounded-2xl h-fit">2024</span>
+                    </div>
+                </div>
+                <div class="glass border border-slate-700 rounded-3xl p-8">
+                    <div class="flex justify-between">
+                        <div>
+                            <div class="font-semibold">Machine Learning for Absolute Beginners</div>
+                            <div class="text-sm text-slate-400">Alisson • Idan Gabrieli</div>
+                        </div>
+                        <span class="text-xs bg-emerald-900 text-emerald-300 px-4 py-2 rounded-2xl h-fit">2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- education -->
+
+    <!-- Education Section -->
+    <section id="education" class="py-24 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <!-- <span class="uppercase tracking-[3px] text-blue-400 font-medium text-sm">CHAPTER 06</span> -->
+                <h2 class="text-5xl md:text-6xl font-bold heading-font tracking-tighter mt-3">
+                    Education &amp; Certifications
+                </h2>
+                <p class="mt-4 text-slate-400 text-lg">Academic foundation and continuous learning</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid md:grid-cols-5 gap-12">
+                
+                <!-- Degree -->
+                <div class="md:col-span-3 bg-slate-900 border border-slate-700 rounded-3xl p-10">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center text-3xl">
+                            🎓
+                        </div>
+                        <div>
+                            <span class="px-4 py-2 bg-blue-500/10 text-blue-400 text-sm font-medium rounded-2xl">Bachelor's Degree</span>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-3xl font-semibold leading-tight">Bachelor of Science in Computer Science</h3>
+                    <p class="text-blue-400 text-xl mt-2">Federal University of Lafia, Nigeria</p>
+                    
+                    <div class="mt-8 flex items-center gap-6 text-slate-400">
+                        <div>
+                            <span class="block text-xs uppercase tracking-widest">Graduated</span>
+                            <span class="font-medium text-slate-200">November 2024</span>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase tracking-widest">GPA</span>
+                            <span class="font-medium text-slate-200">3.8 / 5.0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10 border-t border-slate-700 pt-8">
+                        <h4 class="font-medium text-slate-300 mb-4">Project Topic</h4>
+                        <div class="grid gap-x-8 gap-y-3 text-sm text-slate-400">
+                            <div>• Comparative Analysis of Regression Models Between Python and R Platforms.</div>
+                            <p class="font-medium text-slate-200 mt-3">
+                                In this research project, SEVEN(7) Regression Models were put into practice 
+                            </p>
+
+
+                        <!-- <div class="grid grid-cols-2 gap-x-8 gap-y-3 text-sm text-slate-400"> -->
+                            <!-- <div>• Deep Learning</div>
+                            <div>• Algorithms &amp; Data Structures</div>
+                            <div>• Artificial Intelligence</div>
+                            <div>• Computer Vision</div>
+                            <div>• Big Data Systems</div> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="md:col-span-2 space-y-8">
+                    
+                    <!-- Cert 1 -->
+                    <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 hover:border-blue-500 transition-all group">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-semibold text-lg">Deep Learning Specialization</p>
+                                <p class="text-blue-400">Coursera • Andrew Ng</p>
+                            </div>
+                            <span class="text-xs bg-emerald-900 text-emerald-400 px-4 py-2 rounded-2xl font-medium">2024</span>
+                        </div>
+                        <div class="mt-6 text-sm text-slate-400">
+                            5-course series covering neural networks, CNNs, RNNs, Transformers, and sequence models.
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 hover:border-blue-500 transition-all group">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-semibold text-lg">AWS Certified Machine Learning — Specialty</p>
+                                <p class="text-blue-400">Amazon Web Services</p>
+                            </div>
+                            <span class="text-xs bg-emerald-900 text-emerald-400 px-4 py-2 rounded-2xl font-medium">2023</span>
+                        </div>
+                        <div class="mt-6 text-sm text-slate-400">
+                            Expertise in designing, implementing, and deploying ML solutions on AWS.
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 hover:border-blue-500 transition-all group">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-semibold text-lg">TensorFlow Developer Certificate</p>
+                                <p class="text-blue-400">Google</p>
+                            </div>
+                            <span class="text-xs bg-emerald-900 text-emerald-400 px-4 py-2 rounded-2xl font-medium">2024</span>
+                        </div>
+                        <div class="mt-6 text-sm text-slate-400">
+                            Official certification demonstrating proficiency in building and deploying TensorFlow models.
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 hover:border-blue-500 transition-all group">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-semibold text-lg">Machine Learning with Python</p>
+                                <p class="text-blue-400">IBM • Coursera</p>
+                            </div>
+                            <span class="text-xs bg-emerald-900 text-emerald-400 px-4 py-2 rounded-2xl font-medium">2023</span>
+                        </div>
+                        <div class="mt-6 text-sm text-slate-400">
+                            Comprehensive training in supervised and unsupervised learning algorithms.
+                        </div>
+                    </div>
+
+                    <!-- Cert 5 -->
+                    <!-- <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 hover:border-blue-500 transition-all group">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-semibold text-lg">Machine Learning with Python</p>
+                                <p class="text-blue-400">IBM • Coursera</p>
+                            </div>
+                            <span class="text-xs bg-emerald-900 text-emerald-400 px-4 py-2 rounded-2xl font-medium">2023</span>
+                        </div>
+                        <div class="mt-6 text-sm text-slate-400">
+                            Comprehensive training in supervised and unsupervised learning algorithms.
+                        </div>
+                    </div>  -->
+
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                <p class="text-slate-400 text-sm">
+                    Committed to continuous learning • Currently exploring Large Language Models and AI Agents
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ends here -->
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-slate-900">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <!-- <span class="text-blue-400 font-medium">FINAL CHAPTER</span> -->
+                <h2 class="text-5xl heading-font font-semibold mt-3">Let's Build Something Great</h2>
+                <p class="mt-4 text-slate-400">Have an exciting project? I'm currently open to collaborations.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-5 gap-12">
+                <div class="md:col-span-2 space-y-8">
+                    <div>
+                        <p class="text-slate-400">Email</p>
+                        <a href="mailto:alex@rivera.dev" class="block text-xl hover:text-blue-400 transition">ishaqbalogun505@gmail.com</a>
+                    </div>
+                    <div>
+                        <p class="text-slate-400">Phone</p>
+                        <a href="tel:+2348147042170" class="block text-xl hover:text-blue-400 transition">+ 234 814 704 2170</a>
+                    </div>
+                    <div>
+                        <p class="text-slate-400">Location</p>
+                        <p class="text-xl">Lafia Nasarawa State, Nigeria</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="md:col-span-3">
+                    <form id="contact-form" onsubmit="handleSubmit(event)" class="space-y-6">
+                        <div class="grid grid-cols-2 gap-6">
+                            <input type="text" id="name" placeholder="Your Name" 
+                                   class="bg-slate-800 border border-slate-700 focus:border-blue-500 rounded-2xl px-6 py-5 outline-none transition">
+                            <input type="email" id="email" placeholder="Email Address" 
+                                   class="bg-slate-800 border border-slate-700 focus:border-blue-500 rounded-2xl px-6 py-5 outline-none transition">
+                        </div>
+                        <input type="text" id="subject" placeholder="Subject" 
+                               class="w-full bg-slate-800 border border-slate-700 focus:border-blue-500 rounded-2xl px-6 py-5 outline-none transition">
+                        <textarea id="message" rows="6" placeholder="Tell me about your project..." 
+                                  class="w-full bg-slate-800 border border-slate-700 focus:border-blue-500 rounded-3xl px-6 py-5 outline-none transition resize-none"></textarea>
+                        
+                        <button type="submit"
+                                class="w-full py-6 bg-white text-slate-950 font-semibold rounded-3xl hover:bg-slate-100 transition flex items-center justify-center gap-3">
+                            SEND MESSAGE
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex justify-center gap-8 text-3xl mb-8">
+                <a href="https://www.github.com/balogun99" class="hover:text-blue-400 transition"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/ishaq-balogun-2a13282b2" class="hover:text-blue-400 transition"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+            
+            <p class="text-slate-500">© 2026 Ishaq Balogun. All Rights Reserved.</p>
+            
+            <!-- <div class="mt-8 flex justify-center gap-8 text-xs text-slate-500">
+                <a href="#" class="hover:text-slate-300">Privacy</a>
+                <a href="#" class="hover:text-slate-300">Terms</a>
+                <a href="#" class="hover:text-slate-300">Sitemap</a>
+            </div> -->
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already loaded via CDN
+        
+        function smoothScrollTo(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                const navHeight = 80;
+                const elementPosition = element.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.scrollY - navHeight;
+                
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+        
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+        
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            
+            if (!name) {
+                alert("Please enter your name.");
+                return;
+            }
+            
+            alert(`Thank you, ${name}! Your message has been received. I'll get back to you shortly.`);
+            
+            // Reset form
+            e.target.reset();
+        }
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+        
+        // Keyboard escape support for mobile menu
+        document.addEventListener('keydown', function(e) {
+            if (e.key === "Escape") {
+                const menu = document.getElementById('mobile-menu');
+                if (!menu.classList.contains('hidden')) {
+                    menu.classList.add('hidden');
+                }
+            }
+        });
+        
+        // Active nav highlighting (simple version)
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('text-blue-400');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-blue-400');
+                }
+            });
+        });
+
+        var typed = new Typed("#typing", {
+        strings: [
+        "Machine Learning Engineer",
+        "Deep Learning Engineer",
+        "Python Developer",
+        "Data Scientist"
+        ],
+        typeSpeed: 50,
+        backSpeed: 30,
+        loop: true
+    });
+        
+        // Initialize
+        console.log('%c✅ Portfolio website loaded successfully!', 'color: #60a5fa; font-family: monospace');
+    </script>
+
+    <!-- interactive project modals -->
+
+    <script>
+    const projects = [
+        {
+            title: "Healthcare Chatbot",
+            image: "https://picsum.photos/id/201/1200/600",
+            badge: "AI-Powered",
+            badgeColor: "emerald",
+            description: "An intelligent healthcare assistant that uses advanced NLP and Retrieval-Augmented Generation (RAG) to analyze symptoms, provide preliminary insights, answer medical queries, and recommend next steps. Built with a focus on privacy and accuracy.",
+            technologies: ["Python", "LangChain", "Streamlit", "Hugging Face", "FAISS", "OpenAI"],
+            achievements: [
+                "Reduced response time by 65%",
+                "Achieved 91% user satisfaction in testing",
+                "Integrated with multiple medical knowledge bases"
+            ],
+            github: "#",
+            demo: "#"
+        },
+        {
+            title: "CIFAR-10 Image Classification",
+            image: "https://picsum.photos/id/180/1200/600",
+            badge: "Computer Vision",
+            badgeColor: "violet",
+            description: "High-performance image classification model using ResNet-50 with transfer learning and advanced data augmentation techniques. The model demonstrates excellent generalization on the CIFAR-10 benchmark dataset.",
+            technologies: ["PyTorch", "ResNet", "CNN", "Albumentations", "TensorBoard"],
+            achievements: [
+                "94.2% test accuracy",
+                "Implemented custom learning rate scheduler",
+                "Deployed as a FastAPI service"
+            ],
+            github: "#",
+            demo: "#"
+        },
+        {
+            title: "Scholarship Recommendation System",
+            image: "https://picsum.photos/id/237/1200/600",
+            badge: "Recommendation Engine",
+            badgeColor: "amber",
+            description: "Hybrid recommendation system combining collaborative filtering and content-based approaches to match students with relevant scholarships based on academic profile, interests, and eligibility.",
+            technologies: ["Python", "Scikit-learn", "Pandas", "Streamlit", "Surprise"],
+            achievements: [
+                "Improved match relevance by 47%",
+                "Processed 10,000+ scholarship records",
+                "Beautiful interactive dashboard"
+            ],
+            github: "#",
+            demo: "#"
+        },
+        {
+            title: "Bank Marketing Prediction",
+            image: "https://picsum.photos/id/251/1200/600",
+            badge: "Predictive Analytics",
+            badgeColor: "rose",
+            description: "Machine learning solution to predict customer response to term deposit campaigns. Includes comprehensive EDA, feature engineering, and model interpretability using SHAP values.",
+            technologies: ["Python", "XGBoost", "Pandas", "SHAP", "Matplotlib", "Scikit-learn"],
+            achievements: [
+                "AUC Score: 0.91",
+                "Reduced marketing costs by 32%",
+                "Identified top 5 predictive features"
+            ],
+            github: "#",
+            demo: "#"
+        },
+        {
+            title: "Resume Screening System",
+            image: "https://picsum.photos/id/64/1200/600",
+            badge: "NLP & ATS",
+            badgeColor: "sky",
+            description: "AI-powered resume screening tool that ranks candidates based on job descriptions using semantic similarity and keyword analysis. Helps recruiters process hundreds of applications efficiently.",
+            technologies: ["Python", "BERT", "spaCy", "Streamlit", "TF-IDF"],
+            achievements: [
+                "85% ranking accuracy",
+                "Processed resumes in under 2 seconds",
+                "Bias-mitigation techniques applied"
+            ],
+            github: "#",
+            demo: "#"
+        }
+    ];
+
+    function showProjectModal(index) {
+        const project = projects[index];
+        if (!project) return;
+
+        document.getElementById('modal-image').src = project.image;
+        document.getElementById('modal-title').textContent = project.title;
+        document.getElementById('modal-badge').innerHTML = 
+            `<span class="bg-${project.badgeColor}-500 text-${project.badgeColor}-950 px-4 py-1 text-xs font-semibold rounded-2xl">${project.badge}</span>`;
+        
+        document.getElementById('modal-description').textContent = project.description;
+
+        // Technologies
+        const techContainer = document.getElementById('modal-tech');
+        techContainer.innerHTML = project.technologies.map(tech => 
+            `<span class="text-xs px-4 py-2 bg-slate-800 rounded-2xl">${tech}</span>`
+        ).join('');
+
+        // Achievements
+        const achievementsList = document.getElementById('modal-achievements');
+        achievementsList.innerHTML = project.achievements.map(item => 
+            `<li class="flex items-start gap-3"><span class="text-emerald-400 mt-1">•</span> ${item}</li>`
+        ).join('');
+
+        // Links
+        document.getElementById('modal-github').href = project.github;
+        document.getElementById('modal-demo').href = project.demo;
+
+        document.getElementById('project-modal').classList.remove('hidden');
+        document.getElementById('project-modal').classList.add('flex');
+    }
+
+    function closeModal() {
+        const modal = document.getElementById('project-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+    }
+
+    // Close modal when clicking outside the content
+    document.getElementById('project-modal').addEventListener('click', function(e) {
+        if (e.target === this) closeModal();
+    });
+
+    // Close with Escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === "Escape") {
+            const modal = document.getElementById('project-modal');
+            if (!modal.classList.contains('hidden')) closeModal();
+        }
+    });
+
+</script>
+
+<!-- slider js -->
+
+    
+
+<!-- slider js ends here -->
+
+    <!-- ends here -->
+</body>
+</html>

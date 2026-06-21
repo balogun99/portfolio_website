@@ -1,0 +1,262 @@
+<!-- Projects Section with Modals -->
+    <section id="projects" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Header -->
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <!-- <span class="uppercase tracking-[3px] text-blue-400 font-medium text-sm">CHAPTER 03</span> -->
+                    <h2 class="text-5xl md:text-5xl font-bold heading-font tracking-tighter mt-3">
+                        Featured Projects
+                    </h2>
+                </div>
+                <a href="#" target="_blank" 
+                class="mt-6 md:mt-0 inline-flex items-center gap-3 text-blue-400 hover:text-blue-300 font-medium group">
+                    View all projects
+                    <i class="fa-solid fa-arrow-up-right-from-square group-hover:rotate-45 transition"></i>
+                </a>
+                <a href="https://github.com" target="_blank" 
+                class="mt-6 md:mt-0 inline-flex items-center gap-3 text-blue-400 hover:text-blue-300 font-medium group">
+                    View all on GitHub
+                    <i class="fa-solid fa-arrow-up-right-from-square group-hover:rotate-45 transition"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+                
+                <!-- Project 1 -->
+                <div onclick="showProjectModal(0)" class="project-card group cursor-pointer bg-slate-950 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500 transition-all duration-500">
+                    <div class="relative h-56">
+                        <img src="https://picsum.photos/id/201/800/600" alt="Healthcare Chatbot" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-emerald-500 text-emerald-950 text-xs font-semibold px-4 py-1.5 rounded-2xl">AI-Powered</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Healthcare Chatbot</h3>
+                        <p class="text-slate-400 line-clamp-3 mb-6">Intelligent medical assistant using NLP and RAG for symptom analysis and health recommendations.</p>
+                        <button class="text-blue-400 text-sm font-medium flex items-center gap-2 hover:text-blue-300">
+                            View Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div onclick="showProjectModal(1)" class="project-card group cursor-pointer bg-slate-950 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500 transition-all duration-500">
+                    <div class="relative h-56">
+                        <img src="https://picsum.photos/id/180/800/600" alt="CIFAR-10" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-violet-500 text-violet-950 text-xs font-semibold px-4 py-1.5 rounded-2xl">Object Detection</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">CIFAR-10 Image Classification</h3>
+                        <p class="text-slate-400 line-clamp-3 mb-6">Deep learning model using ResNet50 for object recognition.</p>
+                        <button class="text-blue-400 text-sm font-medium flex items-center gap-2 hover:text-blue-300">
+                            View Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div onclick="showProjectModal(2)" class="project-card group cursor-pointer bg-slate-950 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500 transition-all duration-500">
+                    <div class="relative h-56">
+                        <img src="https://picsum.photos/id/237/800/600" alt="kidney" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-amber-500 text-amber-950 text-xs font-semibold px-4 py-1.5 rounded-2xl">Disease Prediction</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Kidney Disease Predictive System</h3>
+                        <p class="text-slate-400 line-clamp-3 mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                            Optio, id deleniti? Deserunt vero repellat, exercitationem voluptatum numquam doloremque eius 
+                            expedita illum ex, impedit perspiciatis autem totam quasi alias tempore libero..</p>
+                        <button class="text-blue-400 text-sm font-medium flex items-center gap-2 hover:text-blue-300">
+                            View Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div onclick="showProjectModal(3)" class="project-card group cursor-pointer bg-slate-950 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500 transition-all duration-500">
+                    <div class="relative h-56">
+                        <img src="https://picsum.photos/id/251/800/600" alt="Bank Marketing" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-rose-500 text-rose-950 text-xs font-semibold px-4 py-1.5 rounded-2xl">Predictive Analytics</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Bank Marketing Prediction</h3>
+                        <p class="text-slate-400 line-clamp-3 mb-6">Predicting term deposit success with Random Forest and feature analysis.</p>
+                        <button class="text-blue-400 text-sm font-medium flex items-center gap-2 hover:text-blue-300">
+                            View Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div onclick="showProjectModal(4)" class="project-card group cursor-pointer bg-slate-950 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500 transition-all duration-500 lg:col-span-2 xl:col-span-1">
+                    <div class="relative h-56">
+                        <img src="https://picsum.photos/id/64/800/600" alt="Resume Screening" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-sky-500 text-sky-950 text-xs font-semibold px-4 py-1.5 rounded-2xl">Machine Learning</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Customer Churn ML Predictive System Web App</h3>
+                        <p class="text-slate-400 line-clamp-3 mb-6">A ML project based on Telecommunications that a user 
+                            inputs values, then predicts whether a customer is churned or not.</p>
+                        <button class="text-blue-400 text-sm font-medium flex items-center gap-2 hover:text-blue-300">
+                            View Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div onclick="showProjectModal(4)" class="project-card group cursor-pointer bg-slate-950 border border-slate-800 rounded-3xl overflow-hidden hover:border-blue-500 transition-all duration-500 lg:col-span-2 xl:col-span-1">
+                    <div class="relative h-56">
+                        <img src="https://picsum.photos/id/64/800/600" alt="Resume Screening" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 right-4 bg-sky-500 text-sky-950 text-xs font-semibold px-4 py-1.5 rounded-2xl">Machine Learning</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">Customer Segmentation for Marketing Strategy</h3>
+                        <p class="text-slate-400 line-clamp-3 mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus, illo.</p>
+                        <button class="text-blue-400 text-sm font-medium flex items-center gap-2 hover:text-blue-300">
+                            View Details <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Project Modal -->
+    <div id="project-modal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-xl z-[100] flex items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-700 rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-hidden flex flex-col">
+            
+            <!-- Modal Header Image -->
+            <div class="relative">
+                <img id="modal-image" src="" alt="" class="w-full h-64 object-cover">
+                <button onclick="closeModal()" 
+                        class="absolute top-4 right-4 w-10 h-10 bg-black/60 hover:bg-black/80 rounded-full flex items-center justify-center text-white transition">
+                    ✕
+                </button>
+            </div>
+            
+            <div class="p-8 overflow-y-auto flex-1">
+                <h2 id="modal-title" class="text-3xl font-bold mb-2"></h2>
+                <div id="modal-badge" class="inline-block px-4 py-1 text-xs font-semibold rounded-2xl mb-6"></div>
+                
+                <div id="modal-description" class="text-slate-300 leading-relaxed text-lg mb-8"></div>
+                
+                <!-- Technologies -->
+                <div class="mb-8">
+                    <h4 class="font-semibold text-slate-400 mb-4">Technologies Used</h4>
+                    <div id="modal-tech" class="flex flex-wrap gap-2"></div>
+                </div>
+                
+                <!-- Key Achievements -->
+                <div class="mb-8">
+                    <h4 class="font-semibold text-slate-400 mb-4">Key Achievements</h4>
+                    <ul id="modal-achievements" class="space-y-3 text-slate-300"></ul>
+                </div>
+                
+                <!-- Action Buttons -->
+                <div class="flex gap-4 pt-6 border-t border-slate-700">
+                    <a id="modal-github" href="#" target="_blank"
+                    class="flex-1 py-5 text-center border border-slate-600 hover:border-white rounded-2xl transition font-medium flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-github"></i> View Code
+                    </a>
+                    <a id="modal-demo" href="#" target="_blank"
+                    class="flex-1 py-5 text-center bg-blue-600 hover:bg-blue-700 rounded-2xl transition font-medium flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-external-link-alt"></i> Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- ends here -->
+
+
+// new codes
+
+Projects Slider Section with Auto-Play
+<section id="projects" class="py-24 bg-slate-900">
+    <div class="max-w-7xl mx-auto px-6">
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+            <div>
+                <span class="uppercase tracking-[3px] text-blue-400 font-medium text-sm">CHAPTER 03</span>
+                <h2 class="text-5xl md:text-6xl font-bold heading-font tracking-tighter mt-3">
+                    Featured Projects
+                </h2>
+            </div>
+            <a href="https://github.com" target="_blank" 
+               class="mt-6 md:mt-0 inline-flex items-center gap-3 text-blue-400 hover:text-blue-300 font-medium group">
+                View all on GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square group-hover:rotate-45 transition"></i>
+            </a>
+        </div>
+
+        <!-- Slider Container -->
+        <div class="relative group">
+            <div id="projects-slider" 
+                 class="flex gap-8 overflow-x-auto snap-x snap-mandatory scrollbar-hide scroll-smooth pb-8 -mx-2 px-2">
+                <!-- Projects injected by JS -->
+            </div>
+
+            <!-- Navigation Arrows -->
+            <button onclick="prevSlide()" 
+                    class="absolute -left-6 top-1/2 -translate-y-1/2 w-14 h-14 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-2xl flex items-center justify-center text-2xl shadow-xl transition z-10 opacity-0 group-hover:opacity-100">
+                ←
+            </button>
+            <button onclick="nextSlide()" 
+                    class="absolute -right-6 top-1/2 -translate-y-1/2 w-14 h-14 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-2xl flex items-center justify-center text-2xl shadow-xl transition z-10 opacity-0 group-hover:opacity-100">
+                →
+            </button>
+
+            <!-- Auto-play Control -->
+            <button onclick="toggleAutoPlay()" 
+                    id="autoplay-btn"
+                    class="absolute bottom-6 right-6 w-10 h-10 bg-slate-800 hover:bg-slate-700 border border-slate-600 rounded-2xl flex items-center justify-center text-lg z-20 transition">
+                ▶️
+            </button>
+        </div>
+
+        <!-- Dots -->
+        <div id="slider-dots" class="flex justify-center gap-3 mt-8"></div>
+    </div>
+</section>
+
+
+    <!-- projects modal -->
+    
+    <!-- Project Modal (Same as before) -->
+<div id="project-modal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-xl z-[100] flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-hidden flex flex-col">
+        <div class="relative">
+            <img id="modal-image" src="" alt="" class="w-full h-64 object-cover">
+            <button onclick="closeModal()" 
+                    class="absolute top-4 right-4 w-10 h-10 bg-black/60 hover:bg-black/80 rounded-full flex items-center justify-center text-white transition">
+                ✕
+            </button>
+        </div>
+        <div class="p-8 overflow-y-auto flex-1">
+            <h2 id="modal-title" class="text-3xl font-bold mb-2"></h2>
+            <div id="modal-badge" class="inline-block px-4 py-1 text-xs font-semibold rounded-2xl mb-6"></div>
+            
+            <div id="modal-description" class="text-slate-300 leading-relaxed text-lg mb-8"></div>
+            
+            <div class="mb-8">
+                <h4 class="font-semibold text-slate-400 mb-4">Technologies Used</h4>
+                <div id="modal-tech" class="flex flex-wrap gap-2"></div>
+            </div>
+            
+            <div class="mb-8">
+                <h4 class="font-semibold text-slate-400 mb-4">Key Achievements</h4>
+                <ul id="modal-achievements" class="space-y-3 text-slate-300"></ul>
+            </div>
+            
+            <div class="flex gap-4 pt-6 border-t border-slate-700">
+                <a id="modal-github" href="#" target="_blank" class="flex-1 py-5 text-center border border-slate-600 hover:border-white rounded-2xl transition font-medium flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a id="modal-demo" href="#" target="_blank" class="flex-1 py-5 text-center bg-blue-600 hover:bg-blue-700 rounded-2xl transition font-medium flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-external-link-alt"></i> Live Demo
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+// ends here
